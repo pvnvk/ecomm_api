@@ -1,0 +1,32 @@
+
+An error occurred while loading ./spec/integration/products_spec.rb.
+Failure/Error: require 'rails_helper'
+
+LoadError:
+  cannot load such file -- rails_helper
+# <internal:/Users/praveenv/.rvm/rubies/ruby-3.2.2/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'
+# <internal:/Users/praveenv/.rvm/rubies/ruby-3.2.2/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'
+# ./spec/swagger_helper.rb:3:in `<top (required)>'
+# <internal:/Users/praveenv/.rvm/rubies/ruby-3.2.2/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'
+# <internal:/Users/praveenv/.rvm/rubies/ruby-3.2.2/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'
+# ./spec/integration/products_spec.rb:1:in `<top (required)>'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/gems/rspec-core-3.13.6/lib/rspec/core/configuration.rb:2144:in `load'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/gems/rspec-core-3.13.6/lib/rspec/core/configuration.rb:2144:in `load_file_handling_errors'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/gems/rspec-core-3.13.6/lib/rspec/core/configuration.rb:1643:in `block in load_spec_files'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/gems/rspec-core-3.13.6/lib/rspec/core/configuration.rb:1641:in `each'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/gems/rspec-core-3.13.6/lib/rspec/core/configuration.rb:1641:in `load_spec_files'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/gems/rspec-core-3.13.6/lib/rspec/core/runner.rb:102:in `setup'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/gems/rspec-core-3.13.6/lib/rspec/core/runner.rb:86:in `run'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/gems/rspec-core-3.13.6/lib/rspec/core/runner.rb:71:in `run'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/gems/rspec-core-3.13.6/lib/rspec/core/runner.rb:45:in `invoke'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/gems/rspec-core-3.13.6/exe/rspec:4:in `<top (required)>'
+# /Users/praveenv/.rvm/rubies/ruby-3.2.2/lib/ruby/site_ruby/3.2.0/rubygems.rb:303:in `load'
+# /Users/praveenv/.rvm/rubies/ruby-3.2.2/lib/ruby/site_ruby/3.2.0/rubygems.rb:303:in `activate_and_load_bin_path'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/bin/rspec:25:in `<main>'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/bin/ruby_executable_hooks:22:in `eval'
+# /Users/praveenv/.rvm/gems/ruby-3.2.2/bin/ruby_executable_hooks:22:in `<main>'
+No examples found.
+
+Finished in 0.00002 seconds (files took 0.08179 seconds to load)
+0 examples, 0 failures, 1 error occurred outside of examples
+
